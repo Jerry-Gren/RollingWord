@@ -214,7 +214,7 @@ class AppController {
         if (wordTextEl) {
             wordTextEl.style.cursor = 'pointer';
             wordTextEl.addEventListener('click', () => {
-                if (this.store.currentWord) this.ui.speakWord(this.store.currentWord.word);
+                // if (this.store.currentWord) this.ui.speakWord(this.store.currentWord.word);
             });
         }
 
