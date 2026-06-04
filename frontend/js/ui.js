@@ -58,7 +58,7 @@ export class UIManager {
         const rollbackBtn = document.getElementById('btnRollback');
         if (rollbackBtn) rollbackBtn.style.display = isCorrected ? 'block' : 'none';
 
-        this.speakWord(word.word);
+        // this.speakWord(word.word);
     }
 
     _renderInfoItem(id, content) {
